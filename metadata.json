@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Tamasha Grill Hurlingham",
+  "description": "Nairobi's ultimate social spot for authentic grill, premium cocktails, and legendary nightlife vibes in Hurlingham.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
